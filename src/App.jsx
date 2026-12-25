@@ -138,8 +138,8 @@ function App() {
           <div className="intro-layout">
             <h2>Technology is changing.<br /><em>Your skills can too.</em></h2>
             <div className="intro-copy">
-              <p>Gava Tech Training Academy is being developed to make digital learning more approachable, practical and connected to real-world work.</p>
-              <p>From customer systems and data to websites and everyday IT, our learning paths are designed around the tools and ideas that help people and organisations move forward.</p>
+              <p>Gava Tech Training Academy focuses on making digital learning more approachable, practical and connected to the needs of modern work.</p>
+              <p>From customer systems and data to websites and everyday IT, our learning paths focus on the tools and ideas that help people and organisations work smarter and move forward.</p>
               <a className="text-link dark-link" href="#approach">See how learning works <ArrowUpRight size={16} /></a>
             </div>
           </div>
@@ -153,7 +153,7 @@ function App() {
         <section className="courses-section section-pad" id="courses">
           <div className="section-heading">
             <div><div className="section-kicker">02 — LEARNING PATHS</div><h2>Find your <em>starting point.</em></h2></div>
-            <p>Explore the areas we plan to cover. Select a course to include it in your enquiry.</p>
+            <p>Explore the academy's learning areas. Select a course to include it in your enquiry.</p>
           </div>
           <div className="course-grid">
             {courses.map((course) => {
@@ -173,7 +173,7 @@ function App() {
               )
             })}
           </div>
-          <p className="course-disclaimer">Course outlines, delivery methods, entry requirements, fees and availability are subject to confirmation.</p>
+          <p className="course-disclaimer">Learning areas are indicative. Confirm course availability, delivery, entry requirements, fees and outcomes directly before making a decision.</p>
         </section>
 
         <section className="approach-section section-pad" id="approach">
@@ -194,7 +194,7 @@ function App() {
         </section>
 
         <section className="faq-section section-pad" id="faq">
-          <div className="faq-heading"><div className="section-kicker">04 — GOOD TO KNOW</div><h2>Questions, <em>answered.</em></h2><p>Some details are still being finalised. Here is what prospective learners should know at this stage.</p></div>
+          <div className="faq-heading"><div className="section-kicker">04 — GOOD TO KNOW</div><h2>Questions, <em>answered.</em></h2><p>Get clear answers about availability, entry requirements, fees and course outcomes before you enrol.</p></div>
           <div className="faq-list">
             {faqs.map(([question, answer], index) => <div className={openFaq === index ? 'faq-item active' : 'faq-item'} key={question}>
               <button onClick={() => setOpenFaq(openFaq === index ? -1 : index)} aria-expanded={openFaq === index}><span>{question}</span><ChevronDown size={18} /></button>
@@ -212,7 +212,7 @@ function App() {
               <span className="contact-card-label">START A CONVERSATION</span>
               <h3>Let's talk about<br />your learning goals.</h3>
               <a className="button button-gold contact-button" href={`https://wa.me/27706797350?text=${encodeURIComponent(`Hello Gava Tech Training Academy. I would like more information about ${selectedCourse || 'your training courses'}.`)}`} target="_blank" rel="noreferrer">Enquire on WhatsApp <ArrowUpRight size={17} /></a>
-              <span className="contact-small">No obligation. Ask for course details first.</span>
+              <span className="contact-small">No obligation. Ask for course details first.</span><a className="contact-email" href={`mailto:kabelo.gopane01@gmail.com?subject=${encodeURIComponent('Gava Tech Training Academy enquiry')}&body=${encodeURIComponent(`Hello Gava Tech Training Academy. I would like more information about ${selectedCourse || 'your training courses'}.`)}`}>Or email the academy <ArrowUpRight size={14} /></a>
             </div>
           </div>
           <div className="contact-foot"><span>GAVA TECH TRAINING ACADEMY</span><span>SKILLS FOR WHAT'S NEXT.</span></div>
